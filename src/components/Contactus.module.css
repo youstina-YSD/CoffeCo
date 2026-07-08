@@ -1,0 +1,38 @@
+.contact{
+    background-image: linear-gradient(to right, #474848, rgb(0, 0, 0));
+    padding: 30px;
+    color: white;
+}
+.say{
+    width: 800px;
+    background-color: white;
+    height: 200px;  
+    border-radius:15px ;  
+    padding: 20px;
+}
+.contactcontainer{
+    display: flex;
+    /* flex-direction: column; */
+    gap: 20px;
+}
+.socialMedia{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    width: 100%;
+    align-items: center;
+    font-size: 1.5rem;
+}
+.lineofC{
+     width: 100%;
+    height: 10px;
+    background-image: radial-gradient(circle at center,#000000 55% ,rgb(255, 255, 255) 100%);
+}
+@media (max-width: 768px){
+    .say{
+        width: 100%;
+        padding: 20px;
+        text-align: left;
+        max-height: auto;
+    }
+}

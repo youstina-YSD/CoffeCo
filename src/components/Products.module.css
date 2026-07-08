@@ -1,0 +1,13 @@
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: rgba(150, 150, 150, 0.148);
+    /* margin-top: 100px; */
+}
+.underheader{
+    height: 60px;
+    width: 100%;
+    /* background-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.427),white);} */
+}

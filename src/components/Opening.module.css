@@ -1,0 +1,109 @@
+.opening {
+    position: relative;
+    /* width: 100%; */
+    height: auto;
+    /* overflow: hidden; */
+
+}
+
+.opening img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.overlaytext {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    z-index: 2;
+    transform: translate(-50%, -100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.overlaytext h2 {
+    font-size: 5rem;
+    color: black;
+}
+
+.overlaytext a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    background-color: rgba(0, 0, 0, 0.482);
+    color: white;
+    width: 200px;
+    justify-content: center;
+    display: flex;
+    height: 50px;
+    align-items: center;
+    border-radius: 20px;
+
+}
+
+.overlaytext span {
+    font-family: 'Oregano', cursive !important;
+    font-size: 5rem !important;
+    color: black;
+}
+
+.overlaytext a:hover {
+    background-color: rgba(255, 255, 255, 0.288);
+    color: black;
+}
+
+.line {
+    width: 100%;
+    height: 10px;
+    background-image: radial-gradient(circle at center, #000000 55%, rgb(255, 255, 255) 100%);
+}
+
+.typing {
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 4px solid black;
+    width: 0;
+    animation: typing 2.5s steps(16) forwards, blink 0.75s step-end infinite;
+
+}
+
+@media (max-width: 425px){
+    .overlaytext h2 span{
+        font-size: 2rem !important;
+    }
+}
+
+@media (max-width:768px) {
+    .overlaytext {
+        /* top: 100%; */
+        left: 50%;
+        transform: translate(-50%, -50%);
+        
+    }
+
+    .overlaytext h2 span{
+        font-size: 2rem;
+        color: rgb(0, 0, 0);
+        text-shadow: 0px 4px 8px #000000a8;
+    }
+}
+
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 12ch;
+    }
+
+}
+
+@keyframes blink {
+    50% {border-color: transparent;}
+    
+}

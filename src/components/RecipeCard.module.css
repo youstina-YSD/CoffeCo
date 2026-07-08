@@ -1,0 +1,76 @@
+.recipecard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    /* border: 2px solid rgba(0, 0, 0, 0.578); */
+    border-radius: 50px;
+    /* outline: rgba(0, 0, 0, 0.378) 1px solid; */
+    padding: 20px;
+    /* align-items: center; */
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.411);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    max-height: 660px;
+    /* gap: 10px; */
+}
+
+.recipecard h2 {
+    text-align: center;
+    font-family: 'Delius Swash Caps', cursive;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.description {
+    /* text-align: center; */
+    font-size: 15px;
+    font-family: 'Delius Swash Caps', cursive;
+
+    margin-bottom: 10px;
+    color: rgba(0, 0, 0, 0.49);
+}
+
+.recipecard img {
+    width: 100%;
+    height: auto;
+    /* border: 1px solid rgba(0, 0, 0, 0.578); */
+    border-radius: 50px;
+    max-height: 400px;
+    /* outline: rgba(0, 0, 0, 0.36) 1px solid; */
+}
+
+.recipecard:hover {
+    cursor: pointer;
+    /* transform: scale(1.05); */
+    /* transition: all 0.6s ease-in-out; */
+}
+
+
+.Button button {
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 50px;
+    height: 40px;
+    cursor: pointer;
+
+}
+
+.Button button:hover {
+    background-color: black;
+    color: white;
+    /* transition: all 0.3s ease-in-out; */
+}

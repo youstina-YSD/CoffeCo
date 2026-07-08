@@ -1,0 +1,102 @@
+ [
+  {
+    "id": 1,
+    "title": "Americano",
+    "description": "Espresso with hot water, smooth and light.",
+    "price": 2.50,
+    "image": "Americano.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Cappuccino",
+    "description": "Espresso with steamed milk and a thick layer of foam.",
+    "price": 3.50,
+    "image": "cuppuchino.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Latte",
+    "description": "Smooth blend of espresso and steamed milk, topped with a light layer of foam.",
+    "price": 3.75,
+    "image": "Latte.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Espresso",
+    "description": "A strong and concentrated shot of coffee.",
+    "price": 2.00,
+    "image": "Espresso.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Mocha",
+    "description": "A delightful mix of espresso, steamed milk, and chocolate syrup.",
+    "price": 4.00,
+    "image": "Mocha.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Coffee Capsules",
+    "description": "Ready-to-brew coffee in easy capsules.",
+    "price": 3.50,
+    "image": "Coffee Capsules.jpg"
+  },
+  {
+    "id":7,
+    "title": "Cold Brew Coffee",
+    "description": "Smooth coffee brewed cold for a refreshing taste.",
+    "price": 3.00,
+    "image": "Cold Brew Coffee.jpg"
+  },
+  {
+  "id": 8,
+  "title": "Frappuccino",
+  "description": "Iced blended coffee with a creamy taste.",
+  "price": 6.50,
+  "image": "Frappuccino.jpg"
+},
+{
+  "id": 9,
+  "title": "French Press Coffee",
+  "description": "Rich coffee brewed in a classic press.",
+  "price": 4.00,
+  "image": "French Press Coffee.jpg"
+},
+{
+  "id": 10,
+  "title": "Ground Coffee",
+  "description": "Fresh coffee already ground and ready to brew.",
+  "price": 12.00,
+  "image": "Ground Coffee.jpg"
+},
+{
+  "id": 11,
+  "title": "Macchiato",
+  "description": "Espresso topped with a little milk foam.",
+  "price": 5.00,
+  "image": "Macchiato.jpg"
+},
+{
+  "id": 12,
+  "title": "Thermal Coffee Mug",
+  "description": "Keeps your coffee hot or cold longer.",
+  "price": 15.00,
+  "image": "Thermal Coffee Mug.jpg"
+},
+{
+  "id": 13,
+  "title": "Turkish Coffee Mug",
+  "description": "Traditional mug for serving Turkish coffee.",
+  "price": 8.00,
+  "image": "Turkish Coffee Mug.jpg"
+},
+{
+  "id": 14,
+  "title": "Whole Coffee Beans",
+  "description": "Premium beans for grinding and fresh brewing.",
+  "price": 15.00,
+  "image": "Whole Coffee Beans.jpg"
+}
+
+
+]
